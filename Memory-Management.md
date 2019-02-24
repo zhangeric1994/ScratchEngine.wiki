@@ -1,4 +1,5 @@
 # Memory Block
+
 ## 64-bit OS
 <table>
   <tr>
@@ -27,6 +28,7 @@
     <td width="128">64b</td>
   </tr>
 </table>
+
 ## 32-bit OS
 <table>
   <tr>
