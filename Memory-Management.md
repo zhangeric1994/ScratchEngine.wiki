@@ -43,6 +43,7 @@
     <td width="64">parent</td>
     <td width="64">left</td>
     <td width="64">right</td>
+    <td width="64">height</td>
     <td width="64">next</td>
     <td width="64">previous</td>
     <td width="64">...</td>
