@@ -15,14 +15,14 @@
     <td width="128">...</td>
   </tr>
   <tr>
-    <td width="64">32B</td>
-    <td width="128">64B</td>
-    <td width="128">64B</td>
-    <td width="128">64B</td>
-    <td width="128">64B</td>
-    <td width="128">64B</td>
-    <td width="128">64B</td>
+    <td width="64">32b</td>
+    <td width="128">64b</td>
+    <td width="128">64b</td>
+    <td width="128">64b</td>
+    <td width="128">64b</td>
+    <td width="128">64b</td>
+    <td width="128">64b</td>
     <td width="128">?</td>
-    <td width="128">64B</td>
+    <td width="128">64b</td>
   </tr>
 </table>
